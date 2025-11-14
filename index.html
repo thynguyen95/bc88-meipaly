@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Meipaly</title>
+
+        <!-- GOOGLE FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- FONT AWESOME -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+
+        <!-- SLICK JS -->
+        <link rel="stylesheet" href="./js/slick/slick.css" />
+        <link rel="stylesheet" href="./js/slick/slick-theme.css" />
+
+        <!-- FANCYBOX -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+        />
+
+        <!-- ANIMATE  -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+        />
+
+        <!-- MAIN CSS -->
+        <link rel="stylesheet" href="./css/styles.css" />
+    </head>
+    <body>
+        <!-- quy tắc BEM: block - element - modifier -->
+        <!-- header -->
+        <header id="header" class="header">
+            <div class="header__content container">
+                <div class="header__logo animate__animated animate__bounce">
+                    <a href="">
+                        <i class="fab fa-atlassian"></i> <span>meipaly</span>
+                    </a>
+                </div>
+                <nav class="header__nav">
+                    <ul>
+                        <li class="active">
+                            <a href="#">Home</a>
+                        </li>
+                        <li>
+                            <a href="#">Service</a>
+                        </li>
+                        <li>
+                            <a href="#">Showcase</a>
+                        </li>
+                        <li>
+                            <a href="#">Blog</a>
+                        </li>
+                        <li>
+                            <a href="#">About us</a>
+                        </li>
+                        <li>
+                            <a href="#">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- banner/carousel -->
+        <section id="carousel" class="carousel">
+            <div class="carousel__content">
+                <p class="carousel__title1">WELCOME TO MEIPALY AGENCY</p>
+                <h1 class="carousel__title2">
+                    SMART WEB<br />
+                    DESIGN AGENCY
+                </h1>
+                <button class="carousel__btn">READ MORE</button>
+                <div class="carousel__icon">
+                    <i class="fa fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- services -->
+        <section id="service" class="service">
+            <div class="container">
+                <div class="title">
+                    <p class="title__text">SERVICES WE ARE OFFERING</p>
+                    <h2 class="title__main">
+                        WE DESIGN DIGITAL PRODUCTS THAT HELP GROW BUSINESSES.
+                    </h2>
+                    <p class="title__sub">
+                        We are committed to providing our customers with
+                        exceptional service while offering <br />
+                        our employees the best training.
+                    </p>
+                </div>
+
+                <div class="service__content">
+                    <div class="service__slider">
+                        <div class="service__item">
+                            <div class="service__detail">
+                                <i class="fa fa-dice-d6"></i>
+                                <p class="service__text">
+                                    APP MOBILE DEVELOPMENT
+                                </p>
+                                <!-- <div class="line"></div> -->
+                            </div>
+                        </div>
+                        <div class="service__item">
+                            <div class="service__detail">
+                                <i class="fa fa-dice-d6"></i>
+                                <p class="service__text">
+                                    APP MOBILE DEVELOPMENT
+                                </p>
+                            </div>
+                        </div>
+                        <div class="service__item">
+                            <div class="service__detail">
+                                <i class="fa fa-dice-d6"></i>
+                                <p class="service__text">
+                                    APP MOBILE DEVELOPMENT
+                                </p>
+                            </div>
+                        </div>
+                        <div class="service__item">
+                            <div class="service__detail">
+                                <i class="fa fa-dice-d6"></i>
+                                <p class="service__text">
+                                    APP MOBILE DEVELOPMENT
+                                </p>
+                            </div>
+                        </div>
+                        <div class="service__item">
+                            <div class="service__detail">
+                                <i class="fa fa-dice-d6"></i>
+                                <p class="service__text">
+                                    APP MOBILE DEVELOPMENT
+                                </p>
+                            </div>
+                        </div>
+                        <div class="service__item">
+                            <div class="service__detail">
+                                <i class="fa fa-dice-d6"></i>
+                                <p class="service__text">
+                                    APP MOBILE DEVELOPMENT
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- blog -->
+        <section id="blog" class="blog">
+            <div class="container">
+                <div
+                    class="title title--gray wow animate__animated animate__fadeInUp"
+                >
+                    <p class="title__text">OUR NEWS & ARTICLES</p>
+                    <h2 class="title__main">LATEST BLOG POSTS</h2>
+                    <p class="title__sub">
+                        We are committed to providing our customers with
+                        exceptional service while offering our<br />employees
+                        the best training.
+                    </p>
+                </div>
+
+                <div class="blog__content">
+                    <div
+                        class="blog__item blog__item1 wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/showcase_img_1.webp" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/showcase_img_1.webp"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="blog__item wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/grid-metro-2.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-2.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #2"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="blog__item wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/grid-metro-3.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-3.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="blog__item wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/grid-metro-4.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-4.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="blog__item wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/grid-metro-5.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-5.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="blog__item wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/grid-metro-6.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-6.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="blog__item wow animate__animated animate__fadeInUp"
+                    >
+                        <img src="./img/grid-metro-7.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-7.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog__item">
+                        <img src="./img/grid-metro-8.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-8.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog__item">
+                        <img src="./img/grid-metro-9.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-9.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog__item blog__item10">
+                        <img src="./img/grid-metro-10.jpg" alt="" />
+                        <div class="blog__overlay">
+                            <div class="blog__icon">
+                                <a
+                                    href="./img/grid-metro-10.jpg"
+                                    data-fancybox="gallery"
+                                    data-caption="Caption #1"
+                                >
+                                    <i class="fa fa-search-plus"></i>
+                                </a>
+                            </div>
+                            <div class="blog__text">
+                                <p>LOGO</p>
+                                <h3>FLIPPIN BIRD</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- number -->
+        <section id="number" class="number">
+            <div class="container">
+                <div class="number__content">
+                    <div class="number__item">
+                        <p class="counter">8,705</p>
+                        <h3>PROJECTS COMPLETED</h3>
+                    </div>
+                    <div class="number__item">
+                        <p class="counter">480</p>
+                        <h3>ACTIVE CLIENTS</h3>
+                    </div>
+                    <div class="number__item">
+                        <p class="counter">625</p>
+                        <h3>CUPS OF COFFEE</h3>
+                    </div>
+                    <div class="number__item">
+                        <p class="counter">9,774</p>
+                        <h3>HAPPY CLIENTS</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- experience -->
+        <section id="experience" class="experience">
+            <div class="container">
+                <div class="title">
+                    <p class="title__text">HOW DO WE WORKS</p>
+                    <h2 class="title__main">DIGITAL EXPERIENCE</h2>
+                    <p class="title__sub">
+                        We are committed to providing our customers with
+                        exceptional service while offering <br />
+                        our employees the best training.
+                    </p>
+                </div>
+
+                <div class="experience__content">
+                    <video controls poster="./img/home_slider.jpg">
+                        <source src="./img/video.mp4" type="video/mp4" />
+                        Your browser doesn't support HTML5 video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- contact -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="title title--gray">
+                    <h2 class="title__main">CONTACT</h2>
+                    <p class="title__sub">
+                        We are committed to providing our customers with
+                        exceptional service while offering our<br />employees
+                        the best training.
+                    </p>
+                </div>
+
+                <div class="contact__content">
+                    <div class="contact__map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.07368145141!2d106.76782457547885!3d10.88200048927328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174d87d5e3b0c1d%3A0xc6cec09324b1ea35!2zNiDEkC4gU-G7kSA4LCBMaW5oIFh1w6JuLCBUaOG7pyDEkOG7qWMsIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1762179513091!5m2!1svi!2s"
+                            width="600"
+                            height="450"
+                            style="border: 0"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </div>
+                    <div class="contact__form">
+                        <form action="">
+                            <input type="text" placeholder="Username" />
+                            <input type="email" name="" id="" />
+                            <textarea name="" id="" cols="4"></textarea>
+
+                            <button>SUMBIT</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- footer -->
+        <footer id="footer" class="footer"></footer>
+
+        <!-- demo position  -->
+
+        <!-- <div class="parent">
+            <div class="child"></div>
+            <div class="child2"></div>
+        </div> -->
+
+        <br /><br /><br /><br /><br />
+
+        <!-- JS -->
+        <!-- jquery -->
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        ></script>
+
+        <!-- SLICK JS -->
+        <script src="./js/slick/slick.min.js"></script>
+        <script>
+            $(document).ready(function () {
+                $(".service__slider").slick({
+                    // setting-name: setting-value
+                    infinite: true,
+                    slidesToShow: 5,
+                    slidesToScroll: 1,
+                    dots: true,
+                    autoplay: true,
+                    autoplaySpeed: 1000,
+                    arrows: false,
+                });
+            });
+        </script>
+
+        <!-- FANCYBOX -->
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+        <script>
+            Fancybox.bind("[data-fancybox='gallery']", {
+                // Your custom options
+                Carousel: {
+                    Thumbs: false,
+                },
+            });
+
+            // Fancybox.bind("[data-fancybox='gallery2']", {
+            //     // Your custom options
+            //     Carousel: {
+            //         Thumbs: false,
+            //     },
+            // });
+        </script>
+
+        <!-- WAYPOINT -->
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.js"
+            integrity="sha512-ZKNVEa7gi0Dz4Rq9jXcySgcPiK+5f01CqW+ZoKLLKr9VMXuCsw3RjWiv8ZpIOa0hxO79np7Ec8DDWALM0bDOaQ=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        ></script>
+
+        <!-- COUNT UP -->
+        <script src="./js/counting-up/jquery.countup.js"></script>
+        <script>
+            $(".counter").countUp();
+        </script>
+
+        <!-- WOW JS -->
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"
+            integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        ></script>
+        <script>
+            new WOW().init();
+        </script>
+    </body>
+</html>

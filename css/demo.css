@@ -1,0 +1,91 @@
+/* Demo đơn em, rem */
+/* đơn vị em: tính theo div cha gần nhất  */
+html {
+    /* Khi không set font-size thì default là 16px  */
+    font-size: 10px;
+}
+
+body {
+    /* 1em = 10px;
+    1.6em = 16px; */
+
+    /* 1em = 30px;
+    1.6em = 48px */
+    font-size: 1.6em;
+}
+
+.div {
+    /* 1em = ???;
+    1.5em = 24px; */
+    font-size: 1.5em;
+}
+
+/* đơn vị rem: tính theo thẻ cao nhất(thường là thẻ html)  */
+html {
+    font-size: 10px;
+}
+
+body {
+    /* 1rem = 10px;
+    1.6em = 16px; */
+    font-size: 1.6rem;
+}
+
+.div {
+    /* 1rem = 10px;
+    1.5rem = 15px */
+    font-size: 1.5rem;
+}
+
+/* margin là khoảng cách từ thẻ này đến thẻ khác, và margin không được tính vào kích thước thẻ  */
+/* margin-left: auto;
+    margin-right: auto; */
+
+/* shorthand: 
+     + 1 giá trị: áp dụng cho cả 4 góc
+     + 2 giá trị: giá trị 1 áp dụng cho góc top-bottom, giá trị 2 áp dụng cho góc left-right
+     + 3 giá trị: giá trị 1 áp dụng cho góc top, giá trị 2 áp dụng cho góc left-right, giá trị 1 áp dụng cho góc bottom
+     + 4 giá trị: 4 giá trị áp dụng cho 4 góc theo chiều kim đồng hồ => top - right - bottom -left
+    */
+/* margin: auto;  */
+
+/* padding: là khoảng từ nội dung tới border, được tính vào kích thước thẻ  */
+
+/* 
+position: có các giá trị relative, absolute, fixed.
+relative, absolute: đi với nhau theo thứ tự cha con.
+relative: được đặt ở class
+absolute: được đặt class con, class con sẽ di chuyển vị trí dựa trên vị trí của class cha gần nhất có chứa relative với các thuộc top-left-right-bottom 
+*/
+.parent {
+    width: 300px;
+    height: 300px;
+    background: yellow;
+    position: relative;
+}
+
+.child {
+    width: 100px;
+    height: 100px;
+    background: pink;
+    position: absolute;
+    top: 0;
+    /* left: ;
+    right: ;
+    bottom: ; */
+
+    /* cách để canh giữa 1 div theo cả chiều dọc lẫn chiều ngang bằng position  */
+    /* top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+
+    z-index: 1;
+}
+
+.child2 {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    position: absolute;
+    top: 0;
+}
